@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<p align="center"><strong>Describe the API. Load the data.</strong></p>
+<p align="center"><strong>Describe the source. Load the data.</strong></p>
 
 Clyote is an open source command-line tool that loads data from APIs, databases and files into storage you own, then transforms and enriches it. You write YAML files; one executable does the rest and exits.
 
