@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability (private)
+    url: https://github.com/clyote/clyote/security/advisories/new
+    about: Do not open an issue for a vulnerability.
+  - name: A problem with the clyote command
+    url: https://github.com/clyote/clyote/issues/new/choose
+    about: Bugs and requests of the command live in the main repository.

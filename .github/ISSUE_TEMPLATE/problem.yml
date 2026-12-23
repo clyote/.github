@@ -1,0 +1,28 @@
+name: Problem or request
+description: Something of this repository is wrong or missing
+body:
+  - type: markdown
+    attributes:
+      value: Remove real credentials, tokens and customer data from everything you paste.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, or what is missing
+      description: Name the file or the manifest and its version, and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      description: The command you ran and what it printed.
+      render: shell
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The output of `clyote --version`
+    validations:
+      required: false
