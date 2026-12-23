@@ -13,12 +13,14 @@ Clyote is an open source command-line tool that loads data from APIs, databases 
 curl -fsSL https://github.com/clyote/clyote/releases/latest/download/install.sh | sh
 ```
 
-Or `brew install clyote/tap/clyote`. The [quickstart](https://github.com/clyote/clyote#readme) and the [documentation](https://github.com/clyote/clyote/tree/main/docs) are in the main repository.
+Or `brew install clyote/tap/clyote`. Start with the [quickstart](https://clyote.com/docs/tutorials/quickstart/); the [documentation](https://clyote.com/docs/) has the rest.
 
 | Repository | What it holds |
 |---|---|
 | [clyote](https://github.com/clyote/clyote) | The command, its documentation and the MCP server |
 | [clyote-sources](https://github.com/clyote/clyote-sources) | The published API manifests |
 | [homebrew-tap](https://github.com/clyote/homebrew-tap) | The Homebrew formula |
+
+News: [LinkedIn](https://www.linkedin.com/company/clyote), [X](https://x.com/clyotehq), [YouTube](https://www.youtube.com/@clyote).
 
 Found a security problem? Report it [in private](https://github.com/clyote/clyote/security/policy).
