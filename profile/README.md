@@ -21,6 +21,6 @@ Or `brew install clyote/tap/clyote`. Start with the [quickstart](https://clyote.
 | [clyote-sources](https://github.com/clyote/clyote-sources) | The published API manifests |
 | [homebrew-tap](https://github.com/clyote/homebrew-tap) | The Homebrew formula |
 
-News: [LinkedIn](https://www.linkedin.com/company/clyote), [X](https://x.com/clyotehq), [YouTube](https://www.youtube.com/@clyote).
+News: [LinkedIn](https://www.linkedin.com/company/clyote), [X](https://x.com/clyotehq), [YouTube](https://www.youtube.com/@clyote), [Instagram](https://www.instagram.com/clyotehq/).
 
 Found a security problem? Report it [in private](https://github.com/clyote/clyote/security/policy).
